@@ -1,0 +1,469 @@
+
+/* =====================================================
+   ARENA PRO SPORTS
+   Identidade visual: natureza, leveza e confiança.
+   Azul transmite confiança e o branco deixa a página
+   mais leve e agradável para leitura.
+   ===================================================== */
+
+/* Cores utilizadas no projeto */
+:root {
+    --azul-escuro: #123B5D;
+    --azul: #2878B5;
+    --azul-claro: #DCEEF7;
+    --azul-palido: #F2F8FC;
+    --preto: #17212B;
+    --cinza: #64748B;
+    --borda: #D5E1EA;
+    --branco: #FFFFFF;
+}
+
+/* Configuração geral da página */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fundo claro e fonte de fácil leitura */
+body.pagina-catalogo {
+    margin: 0;
+    padding: 0;
+    background-color: var(--azul-palido);
+    color: var(--preto);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+#cabecalho-principal {
+    padding: 42px 20px 30px;
+    color: var(--branco);
+    background: linear-gradient(
+        135deg,
+        var(--azul-escuro),
+        var(--azul)
+    );
+    text-align: center;
+}
+
+#cabecalho-principal h1 {
+    margin: 0 0 10px;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    line-height: 1.2;
+    letter-spacing: 0.3px;
+}
+
+#cabecalho-principal p {
+    margin: 0;
+    color: #EAF5FC;
+    font-size: 1.05rem;
+}
+
+#cabecalho-principal hr {
+    width: min(80%, 760px);
+    height: 2px;
+    margin: 24px auto 0;
+    border: 0;
+    background-color: #B9DDF1;
+}
+
+/* ÁREA PRINCIPAL */
+#conteudo-principal {
+    width: min(94%, 1180px);
+    margin: 0 auto;
+    padding: 34px 0 24px;
+}
+
+/* Cada seção recebe fundo branco e espaçamento próprio */
+section {
+    margin: 0 0 38px;
+    padding: 28px;
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(18, 59, 93, 0.06);
+}
+
+/* Títulos principais */
+h2 {
+    margin: 0 0 10px;
+    color: var(--azul-escuro);
+    font-size: 1.55rem;
+    line-height: 1.3;
+}
+
+/* Subtítulos */
+h3 {
+    margin: 26px 0 10px;
+    color: var(--azul);
+    font-size: 1.12rem;
+}
+
+/* Parágrafos */
+p {
+    margin: 0 0 16px;
+}
+
+section > p {
+    color: #526273;
+}
+
+/* LISTAS */
+.lista-categorias,
+.lista-ranking {
+    padding-left: 26px;
+}
+
+.lista-categorias li,
+.lista-ranking li {
+    margin: 8px 0;
+}
+
+.lista-categorias > li > strong {
+    color: var(--azul-escuro);
+}
+
+.sublista-categorias {
+    padding-left: 24px;
+    color: #526273;
+}
+
+/* GLOSSÁRIO */
+.glossario-tecnico {
+    margin: 12px 0 0;
+}
+
+.glossario-tecnico dt {
+    margin-top: 16px;
+    color: var(--azul-escuro);
+    font-weight: 700;
+}
+
+.glossario-tecnico dd {
+    margin: 4px 0 0 18px;
+    color: #526273;
+}
+
+/* Separadores */
+#conteudo-principal > hr {
+    border: 0;
+    border-top: 1px solid var(--borda);
+    margin: 34px auto;
+}
+
+/* TABELAS */
+.tabela-produtos,
+.tabela-suprimentos-pai {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background-color: var(--branco);
+}
+
+table {
+    color: var(--preto);
+    font-size: 0.94rem;
+}
+
+caption {
+    padding: 12px 8px;
+    color: var(--azul-escuro);
+    font-weight: 700;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid var(--borda);
+    vertical-align: middle;
+}
+
+/* Cabeçalho das tabelas */
+thead th {
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Alternância de cores nas linhas */
+tbody tr:nth-child(even) {
+    background-color: #F5F9FC;
+}
+
+/* Efeito ao passar o mouse sobre as linhas */
+tbody tr:hover {
+    background-color: #EAF4FA;
+}
+
+/* Categorias dos produtos */
+.celula-categoria {
+    background-color: var(--azul-claro);
+    color: var(--azul-escuro);
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Informações finais das tabelas */
+tfoot td {
+    background-color: #EAF2F8;
+    color: #526273;
+    text-align: center;
+}
+
+small {
+    color: #64748B;
+}
+
+/* Situação do estoque */
+.estoque {
+    background-color: #E5F5EC;
+    color: #166534;
+    text-align: center;
+    font-weight: 700;
+}
+
+.ultimas-unidades {
+    background-color: #FFF7D6;
+    color: #854D0E;
+    text-align: center;
+    font-weight: 700;
+}
+
+.esgotado {
+    background-color: #FCE8E8;
+    color: #991B1B;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* TABELA INTERNA DE FORNECEDORES */
+.tabela-fornecedores-filha {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--branco);
+    font-size: 0.86rem;
+}
+
+.tabela-fornecedores-filha th {
+    padding: 8px;
+    background-color: #315F82;
+    color: var(--branco);
+    font-size: 0.82rem;
+}
+
+.tabela-fornecedores-filha td {
+    padding: 8px;
+}
+
+/* FORMULÁRIO */
+.formulario-cadastro {
+    width: 100%;
+}
+
+/* Agrupamento dos campos */
+.grupo-campos {
+    min-width: 0;
+    margin: 22px 0;
+    padding: 22px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background-color: #FBFDFF;
+}
+
+.grupo-campos legend {
+    padding: 0 9px;
+    color: var(--azul-escuro);
+    font-weight: 700;
+}
+
+/* Organização dos campos */
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.campo-form:last-child {
+    margin-bottom: 0;
+}
+
+.campo-form > label {
+    color: #263B4D;
+    font-weight: 600;
+}
+
+/* Dois campos na mesma linha */
+.linha-dupla {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* Aparência dos campos de preenchimento */
+input,
+select,
+textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #B9CAD8;
+    border-radius: 7px;
+    background-color: var(--branco);
+    color: var(--preto);
+    font: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Destaque quando o usuário seleciona um campo */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid rgba(40, 120, 181, 0.18);
+    border-color: var(--azul);
+}
+
+/* Opções de modalidade */
+.grupo-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+}
+
+.opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #34495A;
+}
+
+.opcao-inline input {
+    width: auto;
+    min-height: auto;
+    accent-color: var(--azul);
+}
+
+/* BOTÕES */
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.acoes-formulario button {
+    min-height: 44px;
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 7px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Botão limpar */
+.btn-limpar {
+    background-color: #E7EEF3;
+    color: var(--azul-escuro);
+}
+
+/* Botão enviar */
+.btn-enviar {
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+}
+
+/* Efeitos ao passar o mouse */
+.btn-limpar:hover {
+    background-color: #D5E3EC;
+}
+
+.btn-enviar:hover {
+    background-color: var(--azul);
+}
+
+.acoes-formulario button:active {
+    transform: translateY(1px);
+}
+
+/* RODAPÉ */
+#rodape-principal {
+    padding: 22px 18px;
+    background-color: #E5F0F7;
+    color: #526273;
+    text-align: center;
+}
+
+#rodape-principal hr {
+    width: min(80%, 760px);
+    border: 0;
+    border-top: 1px solid #B9CAD8;
+}
+
+#rodape-principal p {
+    margin: 14px 0 0;
+}
+
+/* RESPONSIVIDADE PARA CELULARES E TABLETS */
+@media (max-width: 700px) {
+
+    #cabecalho-principal {
+        padding: 32px 16px 24px;
+    }
+
+    #conteudo-principal {
+        width: 94%;
+        padding-top: 22px;
+    }
+
+    section {
+        margin-bottom: 24px;
+        padding: 19px 15px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    /* Campos ficam um abaixo do outro no celular */
+    .linha-dupla {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .grupo-campos {
+        padding: 16px 12px;
+    }
+
+    /* Botões ocupam a largura disponível */
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    .acoes-formulario button {
+        width: 100%;
+    }
+
+    /* Tabelas podem ser deslizadas horizontalmente */
+    .tabela-produtos,
+    .tabela-suprimentos-pai {
+        font-size: 0.82rem;
+    }
+}
